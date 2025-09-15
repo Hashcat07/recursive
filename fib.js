@@ -1,5 +1,5 @@
 
-//Fibonacci Without Recusion
+// Fibonacci Without Recusion
 
 function fibs(num){
     let arr=[]
@@ -16,4 +16,18 @@ function fibs(num){
     }
     return arr
 }
+}
+
+// Fibonacci Using Recursive 
+function fibRec(num){
+    if(num===0)
+        return arr=[0]
+    if(num===1){
+        return arr=[0,1]
+    }
+    else{
+        let seq=fibRec(num-1)
+        seq.push(seq[seq.length-1]+seq[seq.length-2])
+        return seq
+    }
 }
